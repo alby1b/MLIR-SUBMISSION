@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Local LLVM/MLIR source, build and installation
+llvm-project/
+llvm-build/
+llvm-install/
+
+# Separate PolyBench clone, outside the submitted Part 2 dependency
+PolyBenchC/
+
+# Build directories
+PART2/build/
+PART2/build-check/
+PART2/build-*/
+
+# Generated Part 1 outputs and executable
+PART1/outputs/
+PART1/test_matmul
+
+# Generated Part 2 executables
+PART2/compare_mlir
+PART2/compare_polybench
+PART2/stencil_driver
+PART2/test_polybench
+
+# Generated Part 2 intermediate files
+PART2/kernels.o
+PART2/kernels.ll
+PART2/kernels_lowered.mlir
+PART2/kernels_llvm.mlir
+PART2/jacobi_mlir.txt
+PART2/seidel_mlir.txt
+
+# Editor and cache files
+.cache/
+.vscode/
+.idea/
+*.log
